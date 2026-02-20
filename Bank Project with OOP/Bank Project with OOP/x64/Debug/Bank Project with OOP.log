@@ -1,0 +1,52 @@
+﻿  Bank Project with OOP.cpp
+C:\Users\PT\Desktop\omar\repos\repos\Bank Project with OOP\Bank Project with OOP\clsString.h(41,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20Project%20with%20OOP.cpp')
+  
+C:\Users\PT\Desktop\omar\repos\repos\Bank Project with OOP\Bank Project with OOP\clsString.h(57,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20Project%20with%20OOP.cpp')
+  
+C:\Users\PT\Desktop\omar\repos\repos\Bank Project with OOP\Bank Project with OOP\clsString.h(194,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20Project%20with%20OOP.cpp')
+  
+C:\Users\PT\Desktop\omar\repos\repos\Bank Project with OOP\Bank Project with OOP\clsString.h(325,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20Project%20with%20OOP.cpp')
+  
+C:\Users\PT\Desktop\omar\repos\repos\Bank Project with OOP\Bank Project with OOP\clsString.h(373,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20Project%20with%20OOP.cpp')
+  
+C:\Users\PT\Desktop\omar\repos\repos\Bank Project with OOP\Bank Project with OOP\clsInputValidate.h(101,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project%20with%20OOP.cpp')
+  
+C:\Users\PT\Desktop\omar\repos\repos\Bank Project with OOP\Bank Project with OOP\clsInputValidate.h(105,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project%20with%20OOP.cpp')
+  
+C:\Users\PT\Desktop\omar\repos\repos\Bank Project with OOP\Bank Project with OOP\clsInputValidate.h(145,16): warning C4244: 'initializing': conversion from 'double' to 'short', possible loss of data
+  (compiling source file 'Bank%20Project%20with%20OOP.cpp')
+  
+C:\Users\PT\Desktop\omar\repos\repos\Bank Project with OOP\Bank Project with OOP\clsInputValidate.h(149,26): warning C4244: '=': conversion from 'double' to 'short', possible loss of data
+  (compiling source file 'Bank%20Project%20with%20OOP.cpp')
+  
+C:\Users\PT\Desktop\omar\repos\repos\Bank Project with OOP\Bank Project with OOP\clsBankClient.h(28,65): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project%20with%20OOP.cpp')
+  
+C:\Users\PT\Desktop\omar\repos\repos\Bank Project with OOP\Bank Project with OOP\clsBankClient.h(357,28): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project%20with%20OOP.cpp')
+  
+C:\Users\PT\Desktop\omar\repos\repos\Bank Project with OOP\Bank Project with OOP\clsBankClient.h(370,32): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project%20with%20OOP.cpp')
+  
+C:\Users\PT\Desktop\omar\repos\repos\Bank Project with OOP\Bank Project with OOP\clsAddNewClientScreen.h(46,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project%20with%20OOP.cpp')
+  
+C:\Users\PT\Desktop\omar\repos\repos\Bank Project with OOP\Bank Project with OOP\clsUpdateClientScreen.h(47,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20Project%20with%20OOP.cpp')
+  
+C:\Users\PT\Desktop\omar\repos\repos\Bank Project with OOP\Bank Project with OOP\clsUtil.h(64,5): warning C4102: 'defualt': unreferenced label
+  (compiling source file 'Bank%20Project%20with%20OOP.cpp')
+  
+C:\Users\PT\Desktop\omar\repos\repos\Bank Project with OOP\Bank Project with OOP\clsTotalBalancesScreen.h(57,82): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Bank%20Project%20with%20OOP.cpp')
+  
+C:\Users\PT\Desktop\omar\repos\repos\Bank Project with OOP\Bank Project with OOP\clsBankClient.h(312,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+C:\Users\PT\Desktop\omar\repos\repos\Bank Project with OOP\Bank Project with OOP\clsUser.h(327,1): warning C4715: 'clsUser::Save': not all control paths return a value
+  Bank Project with OOP.vcxproj -> C:\Users\PT\Desktop\omar\repos\repos\Bank Project with OOP\x64\Debug\Bank Project with OOP.exe
